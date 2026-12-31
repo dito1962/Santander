@@ -143,7 +143,7 @@
     border-radius: 12px;
     box-shadow: var(--shadow);
     border: 1px solid var(--rule);
-    overflow: hidden;
+    overflow-x: auto;
     margin-bottom: 40px;
     opacity: 0;
     animation: fadeUp 0.5s ease 0.35s forwards;
@@ -332,28 +332,28 @@
 <div class="summary-grid">
   <div class="card">
     <div class="card-label">Solde actuel</div>
-    <div class="card-value positive">360,53 €</div>
+    <div class="card-value positive">57,20 €</div>
     <div class="card-sub">Banque Santander</div>
   </div>
   <div class="card">
     <div class="card-label">Total dépenses</div>
-    <div class="card-value negative">12 155,23 €</div>
-    <div class="card-sub">22 paiements</div>
+    <div class="card-value negative">13 135,23 €</div>
+    <div class="card-sub">23 paiements</div>
   </div>
   <div class="card">
     <div class="card-label">Total crédits</div>
-    <div class="card-value positive">12 515,76 €</div>
+    <div class="card-value positive">13 192,43 €</div>
     <div class="card-sub">Virements reçus</div>
   </div>
   <div class="card">
     <div class="card-label">Solde Isabel</div>
-    <div class="card-value positive">218,25 €</div>
-    <div class="card-sub">Versé : 4 270,00 € · Part dûe : 4 051,75 €</div>
+    <div class="card-value positive">241,59 €</div>
+    <div class="card-sub">Versé : 4 620,00 € · Part dûe : 4 378,41 €</div>
   </div>
   <div class="card">
     <div class="card-label">Solde Cristina</div>
-    <div class="card-value positive">142,28 €</div>
-    <div class="card-sub">Versé : 4 194,02 € · Part dûe : 4 051,74 €</div>
+    <div class="card-value negative">−184,39 €</div>
+    <div class="card-sub">Versé : 4 194,02 € · Part dûe : 4 378,41 €</div>
   </div>
   <div class="card">
     <div class="card-label">Solde Celisa</div>
@@ -1529,25 +1529,73 @@
         <td class="amount">—</td>
       </tr>
 
+      <!-- Row 48 -->
+      <tr>
+        <td class="td-date">24/12/2026</td>
+        <td class="td-desc">Versement Isabel</td>
+        <td class="td-bene">Santander</td>
+        <td class="sep-right"><span class="badge badge-virement">Virement</span></td>
+        <td class="amount">—</td>
+        <td class="amount">—</td>
+        <td class="col-hidden amount">—</td>
+        <td class="col-hidden sep-right">—</td>
+        <td class="amount">—</td>
+        <td class="amount credit">350,00</td>
+        <td class="amount positive sep-right">710,53</td>
+        <td class="amount">—</td>
+        <td class="amount">—</td>
+        <td class="sep-right">—</td>
+        <td class="amount credit">350,00</td>
+        <td class="amount positive sep-right">568,25</td>
+        <td class="amount">—</td>
+        <td class="amount sep-right">—</td>
+        <td class="amount">—</td>
+        <td class="amount">—</td>
+      </tr>
+
+      <!-- Row 49 -->
+      <tr>
+        <td class="td-date">31/12/2026</td>
+        <td class="td-desc">Résidence Janvier 2027</td>
+        <td class="td-bene">Abanca</td>
+        <td class="sep-right"><span class="badge badge-paiement">Paiement</span></td>
+        <td class="amount debit">980,00 €</td>
+        <td class="amount">326,66 €</td>
+        <td class="col-hidden amount">2</td>
+        <td class="col-hidden sep-right"><span class="rotation-tag">Cristina-Dito</span></td>
+        <td class="amount debit">980,00</td>
+        <td class="amount credit">326,67</td>
+        <td class="amount positive sep-right">57,20</td>
+        <td class="amount">326,66</td>
+        <td class="amount">326,67</td>
+        <td class="sep-right amount">326,67</td>
+        <td class="amount">—</td>
+        <td class="amount positive sep-right">241,59</td>
+        <td class="amount">—</td>
+        <td class="amount negative sep-right">−184,39</td>
+        <td class="amount">—</td>
+        <td class="amount">—</td>
+      </tr>
+
       <!-- Total row -->
       <tr class="total-row">
         <td colspan="2" style="font-family:'Fraunces',serif;font-style:italic;font-size:14px;">Total</td>
         <td>—</td>
         <td class="sep-right">—</td>
-        <td class="amount debit">12 155,23 €</td>
-        <td class="amount">4 051,67 €</td>
+        <td class="amount debit">13 135,23 €</td>
+        <td class="amount">4 378,33 €</td>
         <td class="col-hidden">—</td>
         <td class="col-hidden sep-right">—</td>
-        <td class="amount debit">12 155,23</td>
-        <td class="amount credit">12 515,76</td>
-        <td class="amount positive sep-right">360,53</td>
-        <td class="amount">4 051,75</td>
-        <td class="amount">4 051,74</td>
-        <td class="sep-right amount">4 051,74</td>
-        <td class="amount credit">4 270,00</td>
-        <td class="amount positive sep-right">218,25</td>
+        <td class="amount debit">13 135,23</td>
+        <td class="amount credit">13 192,43</td>
+        <td class="amount positive sep-right">57,20</td>
+        <td class="amount">4 378,41</td>
+        <td class="amount">4 378,41</td>
+        <td class="sep-right amount">4 378,41</td>
+        <td class="amount credit">4 620,00</td>
+        <td class="amount positive sep-right">241,59</td>
         <td class="amount credit">4 194,02</td>
-        <td class="amount positive sep-right">142,28</td>
+        <td class="amount negative sep-right">−184,39</td>
         <td class="amount credit">3 518,24</td>
         <td class="amount positive">3 518,24</td>
       </tr>
@@ -1556,7 +1604,7 @@
     <tfoot>
       <tr class="table-footer">
         <td colspan="18">
-          Dernière mise à jour : 30/11/2026
+          Dernière mise à jour : 31/12/2026
         </td>
       </tr>
     </tfoot>
